@@ -82,9 +82,9 @@ streamlit run app.py
 - Deploy the model online.
 
 ## 👩‍💻 Author
-**YOUR NAME**
+Nehasri
 
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/nehasri10-4
 
 ---
 
